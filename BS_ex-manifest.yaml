@@ -1191,6 +1191,18 @@ Warfare Legacy Collection:
       when:
         - os: windows
 
+Warlords Under Siege:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Redkar Limited/Warlords_ Under Siege/*.json":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2091500
+
 Wedding Witch:
   installDir:
     Wedding Witch: {}
