@@ -9,6 +9,18 @@
   steam:
     id: 2331220
 
+80's OVERDRIVE:
+  cloud:
+    steam: true
+  files:
+    "<base>/data.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1381440
+
 AColony:
   files:
     "<base>/saves":
