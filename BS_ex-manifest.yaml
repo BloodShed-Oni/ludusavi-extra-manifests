@@ -54,6 +54,44 @@ ADVANCED V.G. Saturn Tribute:
       when:
         - os: windows
 
+Aliens vs. Predator 2:
+  files:
+    "<base>/Profiles/*.txt":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/autoexec.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
+
+"Aliens vs. Predator 2: Primal Hunt":
+  files:
+    "<base>/Profiles/*.txt":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/autoexec.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
+  installDir:
+    Aliens versus Predator 2 - Primal Hunt: {}
+
 "Amarillo's Butt Slapper":
   files:
     "<home>/AppData/LocalLow/AmarilloArts/Amarillo's Butt Slapper":
